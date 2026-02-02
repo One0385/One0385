@@ -31,10 +31,14 @@ Welcome to my GitHub! I'm a Computer Science graduate specializing in Big Data, 
 
 - 🎓 Computer Science (Big Data) graduate from UiTM Shah Alam
 - 💻 Full-stack development enthusiast
+- 🗄️ Current role: Solution Architecture - Heading to Enterprise Architecture!
+- ❓ Side quest: Cloud, cloud, and cloud
+- ❔ Side roles: Certified Professional Wealth Planner from Shazay Associate
 - 🤖 Experienced in AI/ML implementation as a junior level
 - 🌱 Continuous learner, currently exploring Gen AI, ML & DL techniques
 - 👨🏻‍🍳 Lasagna connoisseur - Always up for a culinary chat!
 - ⛰️ Avid hiker based in Selangor, Malaysia
+- 🎳 Casual Bowler Player
 
 ## 💼 Technical Arsenal
 
