@@ -1,11 +1,21 @@
-# Lokman Hakim bin Muhamad 👨‍💻
+# Lokman Hakim Muhd (Loki) 👨‍💻
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lokmanportfolio.netlify.app-blue?style=flat&logo=google-chrome)](https://lokmanportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokman_Hakim-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/lokman-hakim-muhd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokman_Hakim_Muhd-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/lokman-hakim-muhd/)
+[![Email](https://img.shields.io/badge/Email-lokman.hakim0385%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:lokman.hakim0385@gmail.com)
+[![Microsoft Certified](https://img.shields.io/badge/Microsoft_Certified-Power_BI_Data_Analyst_(PL--300)-F2C811?style=flat&logo=powerbi&logoColor=black)](https://learn.microsoft.com/api/credentials/share/en-us/LokmanHakimMuhd-0198/37660A29D83E910E?sharingId=1A076AD3E2600219)
 
-> *Data Analyst | Full Stack Developer | Gen AI Enthusiast*
+> *Cloud Engineer @ Hong Leong Bank | AIOps, GenAI Integrations & Serverless Architecture*
 
-Welcome to my GitHub! I'm a Computer Science graduate specializing in Big Data, passionate about leveraging technology to solve real-world problems. I blend data science with modern development practices to create impactful solutions.
+I engineer custom AI, cloud, and serverless solutions that eliminate manual overhead, enforce strict banking compliance, and scale enterprise efficiency. I specialize in bridging IT operations and strategic automation within regulated financial environments—focusing on **Infrastructure/Platform Engineering and Development** on Google Cloud Platform (GCP).
+
+## ✨ Key Impact & Projects
+
+- **☁️ Cloud & Platform Engineering (GCP):** Architecting scalable cloud infrastructure and serverless workflows at Hong Leong Bank Berhad.
+- **🤖 AIOps & ITSM Automation (Gemini KEDB):** Built an AI-powered Known Error Database using Google Gemini and Apps Script with natural-language search, standardized LLM templates, and a multi-stage approval portal to cut high-severity incident turnaround times.
+- **💬 Cloud & GenAI Systems:** Deployed a Loan Origination System LLM chatbot (adopted globally) and custom Google Flows agents for email labelling, summaries, and trackers across Group Technology.
+- **🛡️ Security & Network Automation:** Assessed global WAF vendors against BNM RMIT & MAS TPRM frameworks and built a Cisco ISE log-diagnostics email agent achieving 100% SLA compliance.
+- **🏛️ IT Governance & BI:** Governed the enterprise rollout of GLPi Asset Management across APAC for BNM compliance; previously engineered RM150M CAPEX/OPEX Power BI dashboards (94% faster reporting) and Flexera VBA audit automation (98% time saved) at Bank Islam.
 
 ## 📊 GitHub Analytics
 
@@ -29,54 +39,35 @@ Welcome to my GitHub! I'm a Computer Science graduate specializing in Big Data, 
 
 ## 🚀 Quick Facts
 
-- 🎓 Computer Science (Big Data) graduate from UiTM Shah Alam
-- 💻 Full-stack development enthusiast
-- 🗄️ Current role: Solution Architecture - Heading to Enterprise Architecture!
-- ❓ Side quest: Cloud, cloud, and cloud
-- ❔ Side roles: Certified Professional Wealth Planner from Shazay Associate
-- 🤖 Experienced in AI/ML implementation as a junior level
-- 🌱 Continuous learner, currently exploring Gen AI, ML & DL techniques
-- 👨🏻‍🍳 Lasagna connoisseur - Always up for a culinary chat!
-- ⛰️ Avid hiker based in Selangor, Malaysia
-- 🎳 Casual Bowler Player
+- ☁️ **Current Role:** Cloud Engineer @ Hong Leong Bank Berhad (Infrastructure/Platform Engineering & Development)
+- 🎓 **Education:** B.Sc. (Hons.) Computer Science (Big Data Analytics) from UiTM Shah Alam — CGPA 3.48 · 4x Dean's List
+- 🏆 **Certified:** Microsoft Certified: Power BI Data Analyst Associate (PL-300) · HackerRank SQL (Advanced) · DataCamp Data Analyst in Python
+- 💼 **Side Quest:** Certified Professional Wealth Planner (PruBSN Takaful)
+- 🍝 **Fuel:** Lasagna connoisseur — always up for a culinary chat!
+- ⛰️ Avid hiker based in Kuala Lumpur / Selangor, Malaysia
+- 🎳 Casual bowler
 
 ## 💼 Technical Arsenal
 
-### 🎨 Frontend Development
+### ☁️ Cloud & Infrastructure
 ```
-HTML | CSS | JavaScript | React | TypeScript | Tailwind CSS | Vite | shadcn-ui
-```
-
-### 🤖 AI & Machine Learning
-```
-Scikit-learn | TensorFlow | PyTorch | Computer Vision | CUDA | Prompt Engineering
+Google Cloud Platform (GCP) | Serverless Architecture | Google Apps Script | Cloud Infrastructure | Azure | AWS | Git & GitHub
 ```
 
-### 📊 Data Science & Analytics
+### 🤖 AIOps, GenAI & Automation
 ```
-Python | Pandas | NumPy | Matplotlib | Seaborn | Plotly
-```
-
-### ☁️ Cloud & Big Data
-```
-AWS | Azure | GCP | Snowflake | Databricks | Microsoft Fabric | BigQuery
+AIOps | Google Gemini | Large Language Models (LLM) | Generative AI | OpenAI API | Workflow Automation | Machine Learning
 ```
 
-### 📈 Business Intelligence
+### 💻 Data Engineering & Programming
 ```
-Power BI | Tableau | Looker
+Python | SQL | PostgreSQL | PySpark | TypeScript | React | JavaScript | Pandas | NumPy | MongoDB | VBA
 ```
 
-## 🛠️ AI Tools Expertise
-
-### Intermediate Proficiency:
-- 🤖 GitHub Copilot & Microsoft Copilot
-- 🧠 Claude (Sonnet 3.5, Sonnet 3.7, Sonnet 4, Opus 4) -> Current Favourite - Specialist in Technical Tasks
-- 💬 GPT-4 Series (4.1, 4o, 4o-mini)
-- 🌟 Gemini (2.0/2.5 Series)
-- 🦙 Llama (3/4)
-- 🔮 Qwen by Alibaba
-- 🐋 DeepSeek (R1, V3)
+### 📊 Business Intelligence & Governance
+```
+Microsoft Power BI (PL-300) | DAX & Power Query | Microsoft Fabric | GLPi Asset Management | Cisco ISE | KNIME
+```
 
 ## 📚 Philosophy
 
@@ -87,8 +78,9 @@ Power BI | Tableau | Looker
 ## 🌐 Let's Connect!
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lokmanportfolio.netlify.app-blue?style=for-the-badge&logo=google-chrome)](https://lokmanportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokman_Hakim-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lokman-hakim-muhd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokman_Hakim_Muhd-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lokman-hakim-muhd/)
+[![Email](https://img.shields.io/badge/Email-lokman.hakim0385%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lokman.hakim0385@gmail.com)
 
 ---
 
-💡 *Open to collaborations and interesting projects! Let's create something amazing together.*
+💡 *Always keen to connect with fellow software engineers, cloud architects, and tech leaders building scalable systems and generative AI workflows.*
