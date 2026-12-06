@@ -11,7 +11,7 @@ I engineer custom AI, cloud, and serverless solutions that eliminate manual over
 
 ## ✨ Key Impact & Projects
 
-- **☁️ Cloud & Platform Engineering (GCP):** Architecting scalable cloud infrastructure and serverless workflows at Hong Leong Bank Berhad.
+- **☁️ Cloud, Platform & AI-Native SDLC Engineering (GCP):** Spearheading migration from Jira to self-hosted open-source Multica to reduce licensing costs and enable AI-assisted SDLC workflows (planning, coding, and QC/QA), alongside architecting scalable GCP cloud infrastructure and serverless workflows at Hong Leong Bank Berhad.
 - **🤖 AIOps & ITSM Automation (Gemini KEDB):** Built an AI-powered Known Error Database using Google Gemini and Apps Script with natural-language search, standardized LLM templates, and a multi-stage approval portal to cut high-severity incident turnaround times.
 - **💬 Cloud & GenAI Systems:** Deployed a Loan Origination System LLM chatbot (adopted globally) and custom Google Flows agents for email labelling, summaries, and trackers across Group Technology.
 - **🛡️ Security & Network Automation:** Assessed global WAF vendors against BNM RMIT & MAS TPRM frameworks and built a Cisco ISE log-diagnostics email agent achieving 100% SLA compliance.
@@ -51,7 +51,7 @@ I engineer custom AI, cloud, and serverless solutions that eliminate manual over
 
 ### ☁️ Cloud & Infrastructure
 ```
-Google Cloud Platform (GCP) | Serverless Architecture | Google Apps Script | Cloud Infrastructure | Azure | AWS | Git & GitHub
+Google Cloud Platform (GCP) | Serverless Architecture | Multica (AI SDLC) | Docker | Google Apps Script | Cloud Infrastructure | Azure | AWS | Git & GitHub
 ```
 
 ### 🤖 AIOps, GenAI & Automation
