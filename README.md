@@ -1,86 +1,37 @@
-# Lokman Hakim Muhd (Loki) 👨‍💻
+# Lokman Hakim Muhd
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-lokmanportfolio.netlify.app-blue?style=flat&logo=google-chrome)](https://lokmanportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokman_Hakim_Muhd-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/lokman-hakim-muhd/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-lokmanportfolio.netlify.app-2563EB?style=flat&logo=google-chrome&logoColor=white)](https://lokmanportfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lokman--hakim--muhd-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lokman-hakim-muhd/)
 [![Email](https://img.shields.io/badge/Email-lokman.hakim0385%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:lokman.hakim0385@gmail.com)
-[![Microsoft Certified](https://img.shields.io/badge/Microsoft_Certified-Power_BI_Data_Analyst_(PL--300)-F2C811?style=flat&logo=powerbi&logoColor=black)](https://learn.microsoft.com/api/credentials/share/en-us/LokmanHakimMuhd-0198/37660A29D83E910E?sharingId=1A076AD3E2600219)
+[![Microsoft Certified](https://img.shields.io/badge/Microsoft_Certified-PL--300_Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)](https://learn.microsoft.com/api/credentials/share/en-us/LokmanHakimMuhd-0198/37660A29D83E910E?sharingId=1A076AD3E2600219)
 
-> *Cloud Engineer @ Hong Leong Bank | AIOps, GenAI Integrations & Serverless Architecture*
+> **Cloud & AI Engineer | Banking & FinTech Automation (AIOps & AI-Native SDLC) | GCP · Gemini · Docker · Python · PL-300**
 
-I engineer custom AI, cloud, and serverless solutions that eliminate manual overhead, enforce strict banking compliance, and scale enterprise efficiency. I specialize in bridging IT operations and strategic automation within regulated financial environments—focusing on **Infrastructure/Platform Engineering and Development** on Google Cloud Platform (GCP).
+I engineer cloud platforms, AIOps workflows, and generative AI integrations in regulated Malaysian banking technology—eliminating recurring commercial licensing overhead, cutting manual operations, and maintaining audit-ready compliance on Google Cloud Platform (GCP).
 
-## ✨ Key Impact & Projects
+## Selected Enterprise Architecture Impact
 
-- **☁️ Cloud, Platform & AI-Native SDLC Engineering (GCP):** Spearheading migration for 200+ engineering seats from Jira to self-hosted open-source Multica to reduce licensing costs and enable AI-assisted SDLC workflows (planning, coding, and QC/QA), alongside architecting scalable GCP cloud infrastructure and serverless workflows at Hong Leong Bank Berhad.
-- **🤖 AIOps & ITSM Automation (Gemini KEDB):** Built an AI-powered Known Error Database using Google Gemini and Apps Script indexing 1,000+ historical incidents for 40+ Incident, Problem & Support staff—cutting known-error triage lookup from ~15–20 mins to under 3 mins while avoiding USD 55–160+/agent/month commercial ITSM AI suites.
-- **💬 Cloud & GenAI Systems:** Deployed a Loan Origination System LLM chatbot supporting 20+ users (adopted globally by the AI Program team) and custom Google Flows agents for email labelling, summaries, and trackers across Group Technology.
-- **🛡️ Security & Network Automation:** Assessed global WAF vendors against BNM RMIT & MAS TPRM frameworks and built a Cisco ISE log-diagnostics email agent achieving 100% SLA compliance.
-- **🏛️ IT Governance & BI:** Governed the enterprise rollout of GLPi Asset Management across APAC for BNM compliance; previously engineered RM150M CAPEX/OPEX Power BI dashboards (94% faster reporting) and Flexera VBA audit automation (98% time saved) at Bank Islam.
+| Initiative | Architecture & Stack | Outcome |
+| :--- | :--- | :--- |
+| **AI-Native SDLC Migration (Jira → Multica)** | Self-hosted open-source **Multica** (`Go`, `Next.js`, `PostgreSQL`, `Docker`) unifying backlog tracking with AI coding agents (planning, coding, QC/QA), auditable run transcripts & HITL review gates | Migrating **200+ engineering seats** off commercial Jira to cut recurring licensing overhead |
+| **AI-Powered KEDB & Governance Portal** | **Google Gemini** natural-language search + **Google Apps Script** multi-stage approval portal | Indexed **1,000+ historical incidents** for **40+ Incident, Problem & Support staff**; cut triage lookup **~15–20 mins → <3 mins** while avoiding **USD 55–160+/agent/month** commercial ITSM AI suites |
+| **Enterprise GenAI & Network Ops** | Loan Origination System LLM chatbot, Group Technology Google Flows ops agents & Cisco ISE wireless anomaly diagnostics agent | Supported **20+ chatbot users** (adopted globally by AI Program team), removed vendor training fees & achieved **100% wireless SLA compliance** |
+| **Security Governance & Banking BI** | Global WAF assessment (**BNM RMIT & MAS TPRM**), APAC **GLPi** Asset Management rollout, RM150M CAPEX/OPEX **Power BI** suite & **Excel VBA** Flexera audits | **94% faster** reporting (`4h → 15m`), **98% audit cut** (`5h → 5m`) & Q3 2026 BNM compliance |
 
-## 📊 GitHub Analytics
+## Core Production Stack
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-    <img src="https://github-readme-stats.vercel.app/api?username=One0385&show_icons=true&theme=algolia#gh-dark-mode-only" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-    <img src="https://github-readme-stats.vercel.app/api?username=One0385&show_icons=true&theme=swift#gh-light-mode-only" />
-  </a>
-</p>
+| Domain | Technologies & Standards |
+| :--- | :--- |
+| **Cloud & Platform** | Google Cloud Platform (GCP) · Cloud Infrastructure · Serverless Architecture · Multica (AI SDLC) · Docker · Google Apps Script · AWS · Azure · Git & GitHub |
+| **AIOps, GenAI & Automation** | Google Gemini · Large Language Models (LLMs) · AI Coding Agents · Prompt Engineering · AIOps · OpenAI API · Workflow Automation · Scikit-learn · Excel VBA |
+| **Data, BI & Governance** | Python · SQL · PostgreSQL · PySpark · TypeScript · Microsoft Power BI (DAX, Power Query) · GLPi · Cisco ISE · BNM RMIT & MAS TPRM |
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/convoychat#gh-dark-mode-only">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=One0385&layout=compact&theme=algolia&langs_count=8&card_width=320#gh-dark-mode-only" />
-  </a>
-  <a href="https://github.com/anuraghazra/convoychat#gh-light-mode-only">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=One0385&layout=compact&theme=swift&langs_count=8&card_width=320#gh-light-mode-only" />
-  </a>
-</p>
+## Credentials & Recognition
 
-## 🚀 Quick Facts
-
-- ☁️ **Current Role:** Cloud Engineer @ Hong Leong Bank Berhad (Infrastructure/Platform Engineering & Development)
-- 🎓 **Education:** B.Sc. (Hons.) Computer Science (Big Data Analytics) from UiTM Shah Alam — CGPA 3.48 · 4x Dean's List
-- 🏆 **Certified:** Microsoft Certified: Power BI Data Analyst Associate (PL-300) · HackerRank SQL (Advanced) · DataCamp Data Analyst in Python
-- 💼 **Side Quest:** Certified Professional Wealth Planner (PruBSN Takaful)
-- 🍝 **Fuel:** Lasagna connoisseur — always up for a culinary chat!
-- ⛰️ Avid hiker based in Kuala Lumpur / Selangor, Malaysia
-- 🎳 Casual bowler
-
-## 💼 Technical Arsenal
-
-### ☁️ Cloud & Infrastructure
-```
-Google Cloud Platform (GCP) | Serverless Architecture | Multica (AI SDLC) | Docker | Google Apps Script | Cloud Infrastructure | Azure | AWS | Git & GitHub
-```
-
-### 🤖 AIOps, GenAI & Automation
-```
-AIOps | Google Gemini | Large Language Models (LLM) | Generative AI | OpenAI API | Workflow Automation | Machine Learning
-```
-
-### 💻 Data Engineering & Programming
-```
-Python | SQL | PostgreSQL | PySpark | TypeScript | React | JavaScript | Pandas | NumPy | MongoDB | VBA
-```
-
-### 📊 Business Intelligence & Governance
-```
-Microsoft Power BI (PL-300) | DAX & Power Query | Microsoft Fabric | GLPi Asset Management | Cisco ISE | KNIME
-```
-
-## 📚 Philosophy
-
-> *"Professionals practice. True professionals work hard to keep their skills sharp and ready. Practice is when you specifically exercise your skills outside of the performance of your job for the sole purpose of refining and enhancing those skills."*
-> 
-> — The Clean Code
-
-## 🌐 Let's Connect!
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-lokmanportfolio.netlify.app-blue?style=for-the-badge&logo=google-chrome)](https://lokmanportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lokman_Hakim_Muhd-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lokman-hakim-muhd/)
-[![Email](https://img.shields.io/badge/Email-lokman.hakim0385%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lokman.hakim0385@gmail.com)
+- **Education:** B.Sc. (Hons.) Computer Science — Big Data Analytics, Universiti Teknologi MARA (`4x Dean's List`, `GPA > 3.5`).
+- **Certifications:** Microsoft Certified: Power BI Data Analyst Associate (`PL-300`) · SQL (Advanced) — HackerRank · Data Analyst in Python — DataCamp · AWS Cloud Practitioner Essentials — Trainocate.
+- **Recognition:** Executive Commendation from the Head of IT Operations for enterprise KEDB & Problem Management AI innovation at Hong Leong Bank.
 
 ---
 
-💡 *Always keen to connect with fellow software engineers, cloud architects, and tech leaders building scalable systems and generative AI workflows.*
+Open to conversations on Cloud Engineering, AI Engineering, Forward Deployed Engineering, and Platform Automation. Outside work & side projects live separately at [lokmanportfolio.netlify.app/links](https://lokmanportfolio.netlify.app/links).
