@@ -11,9 +11,9 @@ I engineer custom AI, cloud, and serverless solutions that eliminate manual over
 
 ## ✨ Key Impact & Projects
 
-- **☁️ Cloud, Platform & AI-Native SDLC Engineering (GCP):** Spearheading migration from Jira to self-hosted open-source Multica to reduce licensing costs and enable AI-assisted SDLC workflows (planning, coding, and QC/QA), alongside architecting scalable GCP cloud infrastructure and serverless workflows at Hong Leong Bank Berhad.
-- **🤖 AIOps & ITSM Automation (Gemini KEDB):** Built an AI-powered Known Error Database using Google Gemini and Apps Script with natural-language search, standardized LLM templates, and a multi-stage approval portal to cut high-severity incident turnaround times.
-- **💬 Cloud & GenAI Systems:** Deployed a Loan Origination System LLM chatbot (adopted globally) and custom Google Flows agents for email labelling, summaries, and trackers across Group Technology.
+- **☁️ Cloud, Platform & AI-Native SDLC Engineering (GCP):** Spearheading migration for 200+ engineering seats from Jira to self-hosted open-source Multica to reduce licensing costs and enable AI-assisted SDLC workflows (planning, coding, and QC/QA), alongside architecting scalable GCP cloud infrastructure and serverless workflows at Hong Leong Bank Berhad.
+- **🤖 AIOps & ITSM Automation (Gemini KEDB):** Built an AI-powered Known Error Database using Google Gemini and Apps Script indexing 1,000+ historical incidents for 40+ Incident, Problem & Support staff—cutting known-error triage lookup from ~15–20 mins to under 3 mins while avoiding USD 55–160+/agent/month commercial ITSM AI suites.
+- **💬 Cloud & GenAI Systems:** Deployed a Loan Origination System LLM chatbot supporting 20+ users (adopted globally by the AI Program team) and custom Google Flows agents for email labelling, summaries, and trackers across Group Technology.
 - **🛡️ Security & Network Automation:** Assessed global WAF vendors against BNM RMIT & MAS TPRM frameworks and built a Cisco ISE log-diagnostics email agent achieving 100% SLA compliance.
 - **🏛️ IT Governance & BI:** Governed the enterprise rollout of GLPi Asset Management across APAC for BNM compliance; previously engineered RM150M CAPEX/OPEX Power BI dashboards (94% faster reporting) and Flexera VBA audit automation (98% time saved) at Bank Islam.
 
